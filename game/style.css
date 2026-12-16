@@ -1,0 +1,13 @@
+/* Lantern Alley page shell: one centred canvas, deep indigo surround. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #14102e; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  background: radial-gradient(1100px 620px at 50% 38%, #2b1d5e 0%, #191138 55%, #100b28 100%);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+#stage { width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+#game {
+  display: block; width: 100%; height: 100%; cursor: pointer;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55);
+}
